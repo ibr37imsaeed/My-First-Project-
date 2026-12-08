@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Appointment Form</title>
+    <!-- ربط ملف الـ CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- الجزء الأيسر: الصورة -->
+        <div class="image-box">
+            <img src="doctor.jpg" alt="Doctor">
+        </div>
+
+        <!-- الجزء الأيمن: الفورم -->
+        <div class="form-box">
+            <h1>Doctor Appointment Form</h1>
+            <hr class="red-line">
+
+            <form>
+                <table>
+                    <tr>
+                        <td class="label-col">Appointment Date</td>
+                        <td>
+                            <input type="date">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col">Appointment Time</td>
+                        <td>
+                            <input type="time">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col">Name</td>
+                        <td>
+                            <input type="text" placeholder="First">
+                            <input type="text" placeholder="Last">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col">Gender</td>
+                        <td>
+                            <label>Male <input type="radio" name="gender" value="male"></label>
+                            <label>Female <input type="radio" name="gender" value="female" checked></label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col">Phone</td>
+                        <td>
+                            <input type="tel" placeholder="####">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col">Address</td>
+                        <td>
+                            <input type="text" placeholder="city">
+                            <input type="text" placeholder="state">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col">Your Query</td>
+                        <td>
+                            <textarea rows="4" cols="35"></textarea>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col top-align">Appointment Type</td>
+                        <td>
+                            <p class="checkbox-title">Select which appointment type(s) you require</p>
+                            <label class="check-item"><input type="checkbox" checked> Cervix checkup</label>
+                            <label class="check-item"><input type="checkbox" checked> Heart checkup</label>
+                            <label class="check-item"><input type="checkbox"> Eye check-up</label>
+                            <label class="check-item"><input type="checkbox"> Hearing Test</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td></td>
+                        <td>
+                            <input type="submit" value="Send" class="send-btn">
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
